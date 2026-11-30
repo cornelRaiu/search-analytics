@@ -8,17 +8,19 @@ Stable tag: 1.6.3
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-See what visitors search for on your site and which searches come up empty. Popular search terms and statistics, stored in your own database.
+Records what visitors search for on your site and shows which searches come up empty. Popular terms and statistics, stored in your own database.
 
 == Description ==
 
 Search Analytics for WP logs what visitors search for on your WordPress site and how many results each search returned. You see which search terms are popular and which came up empty. Everything is stored in your own database.
 
+It's for bloggers deciding what to write next, for store owners who want to know which products people look for, and for support teams whose visitors search before they ask.
+
 Your site search shows what people came for, in their words rather than yours. Say "opening hours" got 41 searches last month and **zero results every time**. Either the page is missing or it says "business hours". The no-results filter lists every gap like that.
 
 = What your search log tells you =
 
-**What to write next.** Searches with no results are topics people expect to find on your site. Sorted by number of searches, they become a to-do list with the most requested topics on top. On a blog, that's your next post. In a help center, it's the answer people keep missing.
+**What to write next.** Searches with no results are topics people expect to find on your site. Sorted by number of searches, they become a to-do list with the most requested topics on top.
 
 **Which pages people can't find.** Sometimes the page exists and visitors still search for it. If "contact" or "shipping" shows up week after week, the link is probably too hard to spot.
 

@@ -8,7 +8,7 @@
 [![Tested up to](https://img.shields.io/wordpress/plugin/tested/search-analytics)](https://wordpress.org/plugins/search-analytics/)
 [![PHP](https://img.shields.io/wordpress/plugin/required-php/search-analytics)](https://wordpress.org/plugins/search-analytics/)
 
-See what visitors search for on your WordPress site and which searches come up empty. Popular search terms and statistics, stored in your own database.
+Records what visitors search for on your WordPress site and shows which searches come up empty. Popular terms and statistics, stored in your own database.
 
 > [!NOTE]
 > `master` can contain changes that aren't released yet. For a stable version, install the plugin from [WordPress.org](https://wordpress.org/plugins/search-analytics/) or download a [release](https://github.com/cornelRaiu/search-analytics/releases).
